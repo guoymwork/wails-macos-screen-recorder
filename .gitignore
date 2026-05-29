@@ -1,0 +1,28 @@
+# Build output
+build/bin/
+ScreenRecorder.dmg
+
+# Icon build artifacts
+icon.iconset/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Wails
+node_modules/
+dist/
+frontend/wailsjs/
